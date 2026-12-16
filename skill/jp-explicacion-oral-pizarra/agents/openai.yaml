@@ -1,0 +1,13 @@
+interface:
+  display_name: "Método JP · Oral, Tiza y Pizarra"
+  short_description: "Explica, dibuja y razona de forma sincronizada"
+  default_prompt: "Usa $jp-explicacion-oral-pizarra para preparar una explicación oral con pizarra sincronizada."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
